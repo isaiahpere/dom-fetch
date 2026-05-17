@@ -1,0 +1,31 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM Fetch</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <h1>Company Lookup</h1>
+
+      <div class="search-controls">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Enter company name..."
+          autocomplete="off"
+        />
+        <button id="search-btn">Search</button>
+      </div>
+
+      <div id="status"></div>
+
+      <div id="results" class="hidden">
+        <div id="wiki-panel" class="panel"></div>
+        <div id="news-panel" class="panel"></div>
+      </div>
+    </div>
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
